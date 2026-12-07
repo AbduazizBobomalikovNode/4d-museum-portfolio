@@ -114,6 +114,12 @@ select.chip { padding-right: 10px; }
 .panel p { line-height: 1.6; color: var(--ink); margin: 0 0 14px; user-select: text; }
 .panel-close { position: absolute; right: 10px; top: 8px; appearance: none; border: 0; background: transparent; color: var(--ink2); font-size: 1.6rem; line-height: 1; cursor: pointer; padding: 4px 8px; }
 .panel-close:hover { color: var(--ink); }
+.panel-media { position: relative; margin: 4px 0 14px; border-radius: 6px; overflow: hidden; background: #0d1117; border: 1px solid var(--line); }
+.panel-media img, .panel-media video { display: block; width: 100%; height: auto; }
+.panel-media img + img { margin-top: 6px; }
+.panel-dots { position: absolute; left: 0; right: 0; bottom: 6px; display: flex; justify-content: center; gap: 6px; }
+.panel-dots button { appearance: none; width: 8px; height: 8px; padding: 0; border-radius: 50%; border: 0; background: rgba(255,255,255,.35); cursor: pointer; }
+.panel-dots button.on { background: var(--accent); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .tag { font-family: var(--font-mono); font-size: .7rem; letter-spacing: .04em; border: 1px solid var(--line); padding: 3px 8px; border-radius: 999px; color: var(--ink2); }
 

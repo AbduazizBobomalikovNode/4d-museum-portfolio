@@ -160,6 +160,43 @@ export function posterTexture(spec: PosterSpec, room: RoomId | null = null): THR
   }, room)
 }
 
+/**
+ * Card for a frame that shows a README animation: the animation plane covers the top, this texture
+ * carries the name and a short description below it. `textTop` is the first text row (texture px).
+ */
+export function mediaCardTexture(spec: Pick<PosterSpec, 'id' | 'title' | 'year' | 'tags'> & { short: string }, textTop: number, room: RoomId | null = null): THREE.CanvasTexture {
+  return makeTexture('card:' + spec.id, 1024, 512, (ctx) => {
+    const accent = langColor(spec.tags?.[0])
+    ctx.fillStyle = '#14161C'
+    ctx.fillRect(0, 0, 1024, 512)
+    ctx.fillStyle = accent
+    ctx.fillRect(0, 0, 1024, 6)
+    ctx.textAlign = 'left'
+    ctx.fillStyle = '#E8E6E0'
+    let tw = 960
+    if (spec.year) {
+      ctx.font = `24px ${FONT_M}`
+      tw = 960 - ctx.measureText(spec.year).width - 24
+    }
+    fitFont(ctx, spec.title, 46, tw, (v) => `800 ${v}px ${FONT_D}`, 22)
+    ctx.fillText(spec.title, 32, textTop + 44)
+    if (spec.year) {
+      ctx.font = `24px ${FONT_M}`
+      ctx.fillStyle = '#A5A39B'
+      ctx.textAlign = 'right'
+      ctx.fillText(spec.year, 992, textTop + 42)
+      ctx.textAlign = 'left'
+    }
+    ctx.font = `27px ${FONT_B}`
+    ctx.fillStyle = '#C9C7BF'
+    let y = textTop + 82
+    for (const line of wrap(ctx, spec.short, 960).slice(0, 2)) {
+      ctx.fillText(line, 32, y)
+      y += 32
+    }
+  }, room)
+}
+
 /** Square language badge. 2-letter marks sit bottom-right (real JS/TS logo layout),
  * longer wordmarks are centred; PY gets Python's blue/yellow split. */
 export function badgeTexture(label: string, bg: string, fg = '#0B0C10', room: RoomId | null = null): THREE.CanvasTexture {

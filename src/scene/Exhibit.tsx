@@ -6,13 +6,32 @@ import type { Exhibit as ExhibitData } from '@/data/types'
 import { roomById } from '@/data/rooms'
 import { useStore } from '@/state/store'
 import { useL, useLang, useT } from '@/lib/useT'
-import { plaqueTexture, posterTexture } from '@/lib/poster'
+import { mediaCardTexture, plaqueTexture, posterTexture } from '@/lib/poster'
 import { Robot } from './Robot'
+import { ExhibitMedia } from './ExhibitMedia'
 import { UNIT_BOX } from '@/lib/geo'
 
 interface Props { data: ExhibitData }
 
 const DEG = Math.PI / 180
+
+/** Frame faces: size, depth in the frame group, and the strip kept for text under a 16:9 animation. */
+const FACE = {
+  frame: { pw: 2.0, ph: 1.3, z: 0.045, textH: 0.34 },
+  screen: { pw: 2.45, ph: 1.35, z: 0.056, textH: 0.36 },
+}
+const MEDIA_TOP = 0.06 // gap above the animation (metres)
+
+function mediaRect(kind: 'frame' | 'screen') {
+  const f = FACE[kind]
+  const h = f.ph - MEDIA_TOP - f.textH
+  return {
+    w: (h * 16) / 9,
+    h,
+    pos: [0, f.ph / 2 - MEDIA_TOP - h / 2, f.z + 0.004] as [number, number, number],
+    textTop: Math.round(((f.ph - f.textH) / f.ph) * 512),
+  }
+}
 
 /**
  * Greybox exhibit: frame on wall / pedestal / screen + diegetic plaque.
@@ -39,6 +58,8 @@ export function Exhibit({ data }: Props) {
     () =>
       data.kind === 'pedestal'
         ? null
+        : data.media
+        ? mediaCardTexture({ id: data.id + ':' + lang, title: data.title, year: data.year, tags: data.tags, short: L(data.short ?? data.description) }, mediaRect(data.kind).textTop, data.roomId)
         : posterTexture({
             id: data.id + ':' + lang,
             title: data.title,
@@ -84,6 +105,7 @@ export function Exhibit({ data }: Props) {
             <planeGeometry args={[2.0, 1.3]} />
             <meshStandardMaterial ref={glow} map={poster} emissive="#ffffff" emissiveMap={poster} emissiveIntensity={0.55} roughness={0.9} />
           </mesh>
+          {data.media && <MediaFace id={data.id} media={data.media} kind="frame" />}
         </group>
       )}
       {data.kind === 'pedestal' && (
@@ -107,6 +129,7 @@ export function Exhibit({ data }: Props) {
             <planeGeometry args={[2.45, 1.35]} />
             <meshStandardMaterial ref={glow} map={poster} emissive="#ffffff" emissiveMap={poster} emissiveIntensity={0.55} />
           </mesh>
+          {data.media && <MediaFace id={data.id} media={data.media} kind="screen" />}
         </group>
       )}
 
@@ -126,4 +149,9 @@ export function Exhibit({ data }: Props) {
       )}
     </group>
   )
+}
+
+function MediaFace({ id, media, kind }: { id: string; media: NonNullable<ExhibitData['media']>; kind: 'frame' | 'screen' }) {
+  const r = mediaRect(kind)
+  return <ExhibitMedia id={id} media={media} w={r.w} h={r.h} position={r.pos} />
 }

@@ -128,7 +128,7 @@ export function FeedbackWall({ position, rotationY = 0 }: { position: [number, n
     }
     row('☎', t('phone'), CONTACT.phone, 400, '#F2B441')
     row('✈', t('telegram'), CONTACT.telegram, 520, '#5DE4FF')
-    row('✉', t('email'), 'azizbek12234@gmail.com', 640, '#F2B441')
+    row('✉', t('email'), 'abdusoftuz@gmail.com', 640, '#F2B441')
 
     ctx.fillStyle = '#6e7681'
     ctx.font = `26px ${FONT_M}`

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-labelledby="t d">
+<title id="t">Smart Call v2 arxitekturasi</title>
+<desc id="d">Panel Socket.io orqali serverga rington yuboradi, ESP8266 serverni so'raydi va server true javobi bilan qo'ng'iroqni chaldiradi. Jadval MongoDBdan olinadi.</desc>
+<defs>
+<marker id="ah-14b8a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14b8a6"/></marker><marker id="ah-60a5fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker><marker id="ah-94a3b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker><marker id="ah-34d399" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker><marker id="ah-c4b5fd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4b5fd"/></marker><marker id="ah-fbbf24" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+<linearGradient id="bellg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+</defs>
+<style>
+.bt{fill:#fff;font-size:17px;font-weight:700}
+.bs{fill:#a9bccf;font-size:12.5px}
+.lb{fill:#cbd5e1;font-size:11.5px}
+.lm{fill:#e2e8f0;font-size:11px}
+.cap{fill:#fff;font-size:15px;font-weight:700}
+.pk{opacity:0;animation-duration:9s;animation-timing-function:linear;animation-iteration-count:infinite}
+.bellg{transform-box:fill-box;transform-origin:50% 0%;animation:bring 9s linear infinite}
+.wv{fill:none;stroke:#fbbf24;stroke-width:3;stroke-linecap:round;opacity:0;animation:bwave 9s linear infinite}
+.wv.b{animation-delay:.25s}
+@keyframes pa{0%,2.22%{opacity:0;transform:translate(690px,98px)}2.23%{opacity:1;transform:translate(690px,98px)}11.11%{opacity:1;transform:translate(550px,138px)}11.12%,100%{opacity:0;transform:translate(550px,138px)}}
+@keyframes pb{0%,11.11%{opacity:0;transform:translate(550px,168px)}11.12%{opacity:1;transform:translate(550px,168px)}20%{opacity:1;transform:translate(690px,138px)}20.01%,100%{opacity:0;transform:translate(690px,138px)}}
+@keyframes pc{0%,20%{opacity:0;transform:translate(455px,280px)}20.01%{opacity:1;transform:translate(455px,280px)}30%{opacity:1;transform:translate(455px,230px)}30.01%,100%{opacity:0;transform:translate(455px,230px)}}
+@keyframes pd{0%,30%{opacity:0;transform:translate(550px,206px)}30.01%{opacity:1;transform:translate(550px,206px)}41.11%{opacity:1;transform:translate(716px,154px)}41.12%,100%{opacity:0;transform:translate(716px,154px)}}
+@keyframes pe{0%,45.56%{opacity:0;transform:translate(212px,122px)}45.57%{opacity:1;transform:translate(212px,122px)}57.78%{opacity:1;transform:translate(360px,152px)}57.79%,100%{opacity:0;transform:translate(360px,152px)}}
+@keyframes pf{0%,62.22%{opacity:0;transform:translate(690px,98px)}62.23%{opacity:1;transform:translate(690px,98px)}71.11%{opacity:1;transform:translate(550px,138px)}71.12%,100%{opacity:0;transform:translate(550px,138px)}}
+@keyframes pg{0%,71.11%{opacity:0;transform:translate(550px,168px)}71.12%{opacity:1;transform:translate(550px,168px)}80%{opacity:1;transform:translate(690px,138px)}80.01%,100%{opacity:0;transform:translate(690px,138px)}}
+@keyframes ph{0%,80%{opacity:0;transform:translate(780px,154px)}80.01%{opacity:1;transform:translate(780px,154px)}85.56%{opacity:1;transform:translate(780px,206px)}85.57%,100%{opacity:0;transform:translate(780px,206px)}}
+
+@keyframes bring{0%,84.44%,100%{transform:rotate(0)}85.14%{transform:rotate(16deg)}85.84%{transform:rotate(-14deg)}86.54%{transform:rotate(11deg)}87.24%{transform:rotate(-9deg)}87.94%{transform:rotate(6deg)}88.64%{transform:rotate(-4deg)}89.44%{transform:rotate(0)}}
+@keyframes bwave{0%,84.44%{opacity:0}85.44%{opacity:.95}98.89%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.pk,.bellg,.wv{animation:none}.wv{opacity:.6}}
+</style>
+<rect x="4" y="4" width="892" height="352" rx="18" fill="#0b1426" stroke="#24385c" stroke-width="2"/>
+<text class="cap" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="32" y="38">Smart Call v2: qurilma protokoli</text>
+<text class="lb" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="868" y="38" text-anchor="end">HTTP polling + Socket.io</text>
+
+<path d="M212 122 L352 151" fill="none" stroke="#14b8a6" stroke-width="2"  marker-end="url(#ah-14b8a6)"/>
+<path d="M690 98 L558 136" fill="none" stroke="#60a5fa" stroke-width="2"  marker-end="url(#ah-60a5fa)"/>
+<path d="M550 168 L682 140" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ah-94a3b8)"/>
+<path d="M550 206 L712 156" fill="none" stroke="#c4b5fd" stroke-width="2"  marker-end="url(#ah-c4b5fd)"/>
+<path d="M455 278 L455 238" fill="none" stroke="#34d399" stroke-width="2"  marker-end="url(#ah-34d399)"/>
+<path d="M780 154 L780 198" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ah-fbbf24)"/>
+
+<rect x="32" y="80" width="180" height="84" rx="12" fill="#14243f" stroke="#14b8a6" stroke-width="2"/>
+<text class="bt" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="122" y="120" text-anchor="middle">Panel</text>
+<text class="bs" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="122" y="140" text-anchor="middle">Socket.io klient</text>
+<rect x="360" y="110" width="190" height="120" rx="12" fill="#14243f" stroke="#14b8a6" stroke-width="2"/>
+<text class="bt" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="455" y="168" text-anchor="middle">Server</text>
+<text class="bs" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="455" y="188" text-anchor="middle">Express + Socket.io</text>
+<rect x="690" y="66" width="180" height="88" rx="12" fill="#14243f" stroke="#60a5fa" stroke-width="2"/>
+<text class="bt" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="780" y="108" text-anchor="middle">ESP8266</text>
+<text class="bs" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="780" y="128" text-anchor="middle">har necha soniyada so‘raydi</text>
+<rect x="360" y="280" width="190" height="58" rx="12" fill="#14243f" stroke="#34d399" stroke-width="2"/>
+<text class="bt" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="455" y="307" text-anchor="middle">MongoDB</text>
+<text class="bs" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="455" y="327" text-anchor="middle">qurilma va jadval</text>
+
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="282" y="84" text-anchor="middle">rington</text>
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="282" y="98" text-anchor="middle">{deviceToken, text:"c"}</text>
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="605" y="94" text-anchor="middle">POST /  {token}</text>
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="632" y="172" text-anchor="middle">"true" | bo‘sh</text>
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="640" y="214" text-anchor="middle">POST /update</text>
+<text class="lm" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" x="640" y="228" text-anchor="middle">["1:08:30", ...]</text>
+<text class="lb" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="470" y="262">reflesh(): jadval</text>
+
+<g transform="translate(780,262)">
+<g class="wvs"><path class="wv a" d="M44 -22 A 40 40 0 0 1 44 12"/><path class="wv b" d="M58 -30 A 56 56 0 0 1 58 20"/><path class="wv a" d="M-44 -22 A 40 40 0 0 0 -44 12"/><path class="wv b" d="M-58 -30 A 56 56 0 0 0 -58 20"/></g>
+<g class="bellg">
+<circle cx="0" cy="-42" r="4" fill="#f59e0b"/>
+<path d="M-26 20 C-17 14 -17 -6 -17 -18 C-17 -30 -9 -37 0 -37 C9 -37 17 -30 17 -18 C17 -6 17 14 26 20 Z" fill="url(#bellg)"/>
+<rect x="-30" y="18" width="60" height="6" rx="3" fill="#d97706"/>
+<circle cx="0" cy="30" r="6" fill="#fde68a"/>
+</g>
+<text class="bt" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" x="0" y="66" text-anchor="middle">Qo‘ng‘iroq</text>
+</g>
+
+<g font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<circle cx="40" cy="262" r="5" fill="#14b8a6"/><text class="lb" x="52" y="266">Panel buyrug‘i: rington</text>
+<circle cx="40" cy="284" r="5" fill="#60a5fa"/><text class="lb" x="52" y="288">Qurilma so‘rovi: POST /</text>
+<circle cx="40" cy="306" r="5" fill="#c4b5fd"/><text class="lb" x="52" y="310">Jadval: /update (MongoDB dan)</text>
+<circle cx="40" cy="328" r="5" fill="#fbbf24"/><text class="lb" x="52" y="332">"true" kelsa qo‘ng‘iroq chalinadi</text>
+</g>
+<circle class="pk" style="animation-name:pa" r="6" fill="#60a5fa"/>
+<circle class="pk" style="animation-name:pb" r="6" fill="#94a3b8"/>
+<circle class="pk" style="animation-name:pc" r="6" fill="#34d399"/>
+<circle class="pk" style="animation-name:pd" r="6" fill="#c4b5fd"/>
+<circle class="pk" style="animation-name:pe" r="7" fill="#14b8a6"/>
+<circle class="pk" style="animation-name:pf" r="6" fill="#60a5fa"/>
+<circle class="pk" style="animation-name:pg" r="8" fill="#14b8a6"/>
+<circle class="pk" style="animation-name:ph" r="6" fill="#fbbf24"/>
+
+</svg>
