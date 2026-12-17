@@ -1,5 +1,7 @@
 # 4D Museum Portfolio
 
+📖 **Batafsil maqola (o'zbekcha):** [3D portfolio muzey: ishlarimni ichkarida aylanib ko‘ring](https://blog.abdusoft.uz/3d-portfolio-muzey)
+
 **A portfolio you walk through: a two-storey 3D museum where every project is an exhibit.**
 
 ### [Live demo: 4d-portfolio.vercel.app](https://4d-portfolio.vercel.app)
